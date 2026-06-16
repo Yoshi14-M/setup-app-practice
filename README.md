@@ -24,7 +24,8 @@ Laravel Sail と Docker を使って、Tutorial 9〜10 のハンズオンで使�
 ## 学んだこと
 
 - Windows領域とWSL(Linux)領域の違い。（別構造であること）
-- Lravel sailを用いたプロジェクト環境構築について
+- Lravel sailを用いたDocker ベースの開発環境構築について
+- アプリケーションキーを再生成する必要性
 
 ## 動作確認
 
